@@ -1,0 +1,41 @@
+{
+  "botName": "Olivia",
+  "colors": {
+    "primary": "#7C5CFF",
+    "success": "#2ECC71",
+    "error": "#E74C3C",
+    "warning": "#F39C12",
+    "info": "#3498DB",
+    "modLog": "#E67E22",
+    "music": "#9B59B6"
+  },
+  "presence": {
+    "status": "online",
+    "activityText": "/play & /queue • Olivia",
+    "activityType": "Listening"
+  },
+  "music": {
+    "defaultVolume": 60,
+    "inactivityTimeoutMs": 300000,
+    "emptyChannelTimeoutMs": 60000,
+    "maxQueueSize": 200,
+    "maxPlaylistItems": 50,
+    "tracksPerPage": 10
+  },
+  "automod": {
+    "enabled": true,
+    "blockInvites": true,
+    "blockSpam": true,
+    "spamMaxMessages": 5,
+    "spamWindowMs": 5000,
+    "duplicateMaxRepeats": 3,
+    "duplicateWindowMs": 15000,
+    "noticeDeleteMs": 6000,
+    "allowedInviteCodes": []
+  },
+  "moderation": {
+    "maxWarningsDisplay": 10,
+    "dmOnAction": true,
+    "logMemberJoins": true
+  }
+}
