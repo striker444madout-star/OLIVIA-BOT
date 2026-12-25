@@ -1,7 +1,10 @@
-node_modules/
-.env
-data/*.json
-data/*.tmp
-*.log
+.idea
+.gitattributes
 .DS_Store
-Thumbs.db
+node_modules/
+dist/
+docs/
+yarn.lock
+yarn-debug.log*
+yarn-error.log*
+**.tgz
